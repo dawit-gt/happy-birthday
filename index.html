@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy 18th Birthday 🎀</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Floating emojis background -->
+  <div class="floaters" id="floaters"></div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">አረረረ</p>
+      <h1> <span class="highlight">18 Molash</span> </h1>
+      <p class="subtitle">አደግሽ በቃ</p>
+      <button class="scroll-btn" onclick="revealGlowup()">↓</button>
+    </div>
+    <div class="crown-anim">👑</div>
+  </section>
+
+  <!-- GLOW UP SECTION -->
+  <section class="glowup" id="glowup-section">
+    <h2 class="section-title">The <span class="highlight"></span> 📁</h2>
+    <p class="section-sub">ለውጥ </p>
+
+    <div class="photo-comparison">
+      <!-- OLD PHOTO -->
+      <div class="photo-card old-card" id="oldCard">
+        <div class="photo-label">ከዝህ 😬</div>
+        <div class="photo-frame">
+          <img src="images/old.png" alt="Old photo" id="oldPhoto"/>
+          <div class="photo-overlay">
+            <span>ማን ናት 🙈</span>
+          </div>
+        </div>
+        <div class="roast-bubbles" id="oldRoasts">
+          <div class="bubble b1">ጠላትሽ እንዳያገኘው</div>
+
+        </div>
+      </div>
+
+      <!-- ARROW -->
+      <div class="arrow-middle">
+        <div class="arrow-glow">→</div>
+        <p class="arrow-caption">18 years</p>
+      </div>
+
+      <!-- NEW PHOTO -->
+      <div class="photo-card new-card" id="newCard">
+        <div class="photo-label">ወደዚህ ✨</div>
+        <div class="photo-frame">
+          <img src="images/new.png" alt="New photo" id="newPhoto"/>
+          <div class="photo-overlay new-overlay">
+            <span>💅</span>
+          </div>
+        </div>
+        <div class="compliment-bubbles" id="newBubbles">
+          <div class="bubble c1">ከ... ወደ ዲቦራ</div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROAST SECTION -->
+  <section class="roast-section">
+    <h2 class="section-title">A <span class="highlight">Love Letter</span> (Kind Of) 💌</h2>
+    <div class="letter-box">
+      <p><strong>Dibora</strong>,</p>
+      <p>Congratulations on surviving 18 whole years.</p>
+    </div>
+  </section>
+  <!-- CONFETTI BIRTHDAY FINALE -->
+  <section class="finale">
+    <h2 class="finale-title">Happy <span class="highlight">18th</span> Birthday! 🎂</h2>
+    <p class="finale-sub"></p>
+    <button class="confetti-btn" onclick="launchConfetti()">🎉 Click For Confetti!</button>
+    <canvas id="confettiCanvas"></canvas>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
